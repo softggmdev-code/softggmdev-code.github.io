@@ -2,6 +2,12 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); versões em [SemVer](https://semver.org/lang/pt-BR/).
 
+## [1.4.0] — 2026-12-10
+### Adicionado
+- Página oficial do Maná (`mana.html`) com capturas reais, funcionalidades, Maná Plus, gerenciamento de assinatura,
+  exclusão de dados, suporte e créditos da Bíblia Livre.
+- Política de privacidade (`mana-privacidade.html`) e termos de uso (`mana-termos.html`) específicos do Maná, versão 1.0.
+
 ## [1.3.0] — 2026-12-10
 ### Alterado
 - Política de privacidade **1.4 definitiva** (aviso removido): seção 7 remete o tratamento das conversas

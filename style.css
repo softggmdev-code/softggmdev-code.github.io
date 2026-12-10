@@ -214,3 +214,13 @@ tr:last-child td { border-bottom: 0; }
 td code { white-space: nowrap; }
 td:first-child { width: 34%; }
 .check.nao li::before { background: #FFEDE8 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C2410C' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M7 7l10 10M17 7L7 17'/%3E%3C/svg%3E") center / 11px no-repeat; }
+
+/* Pagina do Mana (1.4.0) */
+.hero-mana { background: linear-gradient(160deg, #FAF6EF 0%, #F5EFE5 55%, #E9DCC6 100%); color: #3F362C; }
+.hero-mana h1, .hero-mana .lead, .hero-mana .meta { color: #3F362C; }
+.hero-mana .eyebrow { color: #8A7350; }
+.galeria { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 16px; }
+.galeria figure { margin: 0; text-align: center; }
+.galeria img { width: 100%; height: auto; border-radius: 18px; box-shadow: 0 6px 20px rgba(63, 54, 44, .18); }
+.galeria figcaption { font-size: .9rem; margin-top: 8px; color: #7A6C5A; }.hero-mana .btn-ghost { color: #3F362C; border-color: rgba(63, 54, 44, .35); background: rgba(255, 255, 255, .5); }
+.hero-mana .btn-ghost:hover { background: #fff; }
