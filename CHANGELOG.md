@@ -2,6 +2,12 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); versões em [SemVer](https://semver.org/lang/pt-BR/).
 
+## [1.4.1] — 2026-12-10
+### Alterado
+- Maná (app 1.2.2): política de privacidade e termos versão 1.1. Banners em Hoje, Bíblia e Ouvir (no máximo um por tela),
+  código de acesso de revisão guardado só no aparelho, notificações em tempo real da Google Play ao RevenueCat,
+  "Perfil › Minha assinatura" e nome civil completo do responsável (Gabriel Stefani da Silva Santos).
+
 ## [1.4.0] — 2026-12-10
 ### Adicionado
 - Página oficial do Maná (`mana.html`) com capturas reais, funcionalidades, Maná Plus, gerenciamento de assinatura,
