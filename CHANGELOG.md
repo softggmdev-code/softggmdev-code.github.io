@@ -2,6 +2,14 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); versões em [SemVer](https://semver.org/lang/pt-BR/).
 
+## [1.2.0] — 2026-12-10
+### Alterado
+- Termos de uso **1.3 definitivos** (aviso de rascunho removido): identificação de Gabriel Stefani,
+  pessoa física, responsável pela marca Studio GGM.
+- Política de privacidade 1.3: controlador identificado (Gabriel Stefani), canal do titular, direitos do
+  art. 18 da LGPD e reclamação à ANPD. Aviso reduzido a um único item pendente: confirmar a configuração
+  de treinamento das contas dos assistentes de IA (seção 7).
+
 ## [1.1.0] — 2026-12-10
 ### Alterado
 - Política de privacidade e termos de uso 1.2, ainda em **rascunho para revisão** (aviso mantido):
