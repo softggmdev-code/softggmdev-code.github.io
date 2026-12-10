@@ -71,8 +71,7 @@
 
       <article class="prose">
         <h1>Política de Privacidade</h1>
-        <p class="doc-meta">Site da Studio GGM e ferramenta Studio GGM Automação · Versão 1.3 (revisão final pendente de um item) · Última atualização: 10 de dezembro de 2026</p>
-        <div class="notice" role="note"><strong>Revisão final pendente.</strong> Falta confirmar a configuração de uso das conversas para treinamento de modelos nas contas dos assistentes de IA (seção 7). Até essa confirmação, este texto não é a versão definitiva.</div>
+        <p class="doc-meta">Site da Studio GGM e ferramenta Studio GGM Automação · Versão 1.4 · Vigente desde 10 de dezembro de 2026</p>
 
         <h2 id="escopo">1. Escopo</h2>
         <p>Esta política descreve como a Studio GGM trata dados neste site e na <strong>Studio GGM Automação</strong>, a ferramenta administrativa interna que acessa APIs do Google por meio de autorização OAuth 2.0.</p>
@@ -116,7 +115,7 @@
           <li>Gerenciar os aplicativos da Studio GGM: acompanhar avaliações e indicadores de qualidade técnica, conferir e configurar assinaturas, ficha da loja e anúncios.</li>
           <li>Verificar a propriedade dos sites da Studio GGM e acompanhar seu cadastro e indexação na Pesquisa Google.</li>
         </ul>
-        <p>Operações que alteram algo no Google Play, no AdMob ou no Search Console são executadas primeiro em modo de simulação e só são aplicadas por comando explícito do administrador. Os dados não são usados para publicidade, para criar perfis de pessoas, para treinar modelos de inteligência artificial nem para qualquer finalidade diferente das listadas acima.</p>
+        <p>Operações que alteram algo no Google Play, no AdMob ou no Search Console são executadas primeiro em modo de simulação e só são aplicadas por comando explícito do administrador. A Studio GGM não usa os dados para publicidade, para criar perfis de pessoas, para treinar modelos de inteligência artificial nem para qualquer finalidade diferente das listadas acima. O tratamento feito pelos provedores dos assistentes de IA está descrito na seção 7.</p>
 
         <h2 id="assistentes">7. Assistentes de inteligência artificial</h2>
         <p>A Studio GGM opera a ferramenta com o auxílio de assistentes de programação de inteligência artificial, o <strong>Claude</strong> (Anthropic) e o <strong>Codex</strong> (OpenAI), que executam os scripts no computador da Studio GGM a pedido do administrador. Nesse uso:</p>
@@ -125,7 +124,8 @@
           <li>Os scripts nunca exibem nem enviam aos assistentes tokens de acesso, tokens de atualização, arquivos de cliente OAuth ou outras credenciais.</li>
           <li>Os assistentes só executam operações que alteram algo nas contas Google com autorização explícita do administrador.</li>
           <li>A Studio GGM não usa dados obtidos das APIs do Google para desenvolver, melhorar ou treinar modelos de inteligência artificial.</li>
-          <li>Os provedores dos assistentes oferecem configurações que determinam se as conversas podem ser usadas para melhorar seus modelos. A configuração adotada em cada conta da Studio GGM ainda está sendo confirmada e será descrita nesta seção.</li>
+          <li><strong>Tratamento pelos provedores.</strong> O conteúdo das conversas, que pode incluir resultados de consultas às APIs do Google exibidos no terminal, é tratado pela Anthropic e pela OpenAI conforme seus próprios termos, as configurações de cada conta e as respectivas políticas de privacidade: <a href="https://www.anthropic.com/legal/privacy">Anthropic</a> e <a href="https://openai.com/policies/privacy-policy/">OpenAI</a>.</li>
+          <li><strong>Minimização.</strong> Para reduzir os dados que chegam aos assistentes, os scripts consultam preferencialmente dados agregados e dados da própria conta da Studio GGM, nunca exibem o nome de quem avaliou um aplicativo e mascaram e-mails e números longos, como telefones, nos textos de avaliações.</li>
         </ul>
 
         <h2 id="armazenamento">8. Armazenamento local</h2>
@@ -172,10 +172,10 @@
         <p>O uso e a transferência, para qualquer outro aplicativo, de informações recebidas das APIs do Google pela Studio GGM Automação seguirão a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado. Em especial:</p>
         <ul>
           <li>esses dados só são usados para oferecer ou melhorar as funções descritas nesta política, visíveis para o próprio administrador;</li>
-          <li>não são transferidos a terceiros, exceto aos prestadores descritos nas seções 7 e 9, na medida necessária para executar essas funções, por exigência legal ou em caso de fusão, aquisição ou venda de ativos, com aviso prévio;</li>
+          <li>não são transferidos a terceiros, exceto aos provedores dos assistentes de IA e demais prestadores descritos nas seções 7 e 9, na medida necessária para executar essas funções, por exigência legal ou em caso de fusão, aquisição ou venda de ativos, com aviso prévio;</li>
           <li>não são usados nem transferidos para publicidade, inclusive personalizada ou de redirecionamento;</li>
           <li>não são vendidos nem usados para avaliar crédito ou para concessão de empréstimos;</li>
-          <li>não são usados para desenvolver, melhorar ou treinar modelos de inteligência artificial ou aprendizado de máquina generalizados;</li>
+          <li>não são usados pela Studio GGM para desenvolver, melhorar ou treinar modelos de inteligência artificial ou aprendizado de máquina generalizados (o tratamento pelos provedores dos assistentes está descrito na seção 7);</li>
           <li>não são lidos por pessoas além do próprio administrador, salvo com seu consentimento para mensagens específicas, por segurança (por exemplo, para investigar abuso), para cumprir a lei ou quando forem agregados e anonimizados para operações internas.</li>
         </ul>
 
@@ -222,7 +222,7 @@
     </div>
     <div class="wrap footer-base">
       <p>© 2026 Studio GGM. Site estático, sem cookies e sem rastreamento.</p>
-      <p>Versão 1.2.0</p>
+      <p>Versão 1.3.0</p>
     </div>
   </footer>
 </body>

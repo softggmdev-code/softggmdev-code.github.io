@@ -2,6 +2,12 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); versões em [SemVer](https://semver.org/lang/pt-BR/).
 
+## [1.3.0] — 2026-12-10
+### Alterado
+- Política de privacidade **1.4 definitiva** (aviso removido): seção 7 remete o tratamento das conversas
+  aos termos, configurações de conta e políticas de privacidade da Anthropic e da OpenAI, e descreve a
+  minimização (sem nome de avaliadores; e-mails e números longos mascarados nos textos de avaliações).
+
 ## [1.2.0] — 2026-12-10
 ### Alterado
 - Termos de uso **1.3 definitivos** (aviso de rascunho removido): identificação de Gabriel Stefani,
