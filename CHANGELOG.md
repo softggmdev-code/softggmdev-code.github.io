@@ -1,0 +1,17 @@
+# Changelog
+
+Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); versões em [SemVer](https://semver.org/lang/pt-BR/).
+
+## [1.0.0] — 2026-12-10
+### Adicionado
+- Identidade visual: símbolo (G em traço contínuo com pixel central), logotipo claro e escuro,
+  versão monocromática, favicon (16/32/48), ícone Apple, ícone 512 px e imagem de compartilhamento.
+- Paleta (Tinta, Índigo, Índigo escuro, Brasa, Névoa, Grafite), tipografia de sistema e manual em `marca.html`.
+- Páginas: início, sobre, aplicativos, automação, privacidade, termos, suporte e 404.
+- Política de privacidade e termos de uso em **rascunho para revisão** (aviso visível nas páginas).
+- `app-ads.txt` com o publisher do AdMob da Studio GGM.
+- `robots.txt`, `sitemap.xml`, metadados Open Graph, URLs canônicas e CSP sem scripts.
+- Gerador de páginas (`ferramentas/build.ps1`), gerador de imagens e servidor local de teste.
+
+### Base
+- Partiu do rascunho local de 2026-12-09 (nunca publicado), com textos revisados e a página Sobre nova.

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'none'; base-uri 'self'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#0D1024">
+  <title>Studio GGM Automação — Studio GGM</title>
+  <meta name="description" content="Studio GGM Automação: ferramenta administrativa interna que usa as APIs do Google Play e do AdMob, com autorização OAuth, para gerenciar os aplicativos da própria Studio GGM.">
+  <link rel="canonical" href="https://softggmdev-code.github.io/automacao.html">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/marca/simbolo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/marca/apple-touch-icon.png">
+  <meta property="og:site_name" content="Studio GGM">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Studio GGM Automação — Studio GGM">
+  <meta property="og:description" content="Studio GGM Automação: ferramenta administrativa interna que usa as APIs do Google Play e do AdMob, com autorização OAuth, para gerenciar os aplicativos da própria Studio GGM.">
+  <meta property="og:url" content="https://softggmdev-code.github.io/automacao.html">
+  <meta property="og:image" content="https://softggmdev-code.github.io/assets/marca/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="Studio GGM, página inicial">
+        <img src="assets/marca/simbolo.svg" width="36" height="36" alt="">
+        <span class="brand-text"><span class="brand-studio">Studio</span><span class="brand-ggm">GGM</span></span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <ul>
+          <li><a href="./">Início</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="aplicativos.html">Aplicativos</a></li>
+          <li><a href="automacao.html" aria-current="page">Automação</a></li>
+          <li><a href="suporte.html">Suporte</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero hero-compact">
+      <div class="wrap">
+        <span class="eyebrow">Ferramenta interna</span>
+        <h1>Studio GGM Automação</h1>
+        <p class="lead">Conjunto de scripts administrativos de uso interno, executados no computador da Studio GGM, que usam as APIs do Google Play e do AdMob, com autorização OAuth do Google, para consultar e gerenciar os aplicativos da própria Studio GGM.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="privacidade.html">Política de privacidade</a>
+          <a class="btn btn-ghost" href="termos.html">Termos de uso</a>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="para-que">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Para que serve</span>
+          <h2 id="para-que">Gestão dos aplicativos da Studio GGM</h2>
+          <p>A ferramenta não é oferecida ao público. Ela é usada apenas pela equipe da Studio GGM, com a conta Google administrativa da própria Studio GGM, e atua somente sobre as contas e os aplicativos da Studio GGM.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3l14 9-14 9z"/></svg></div>
+            <h3>Google Play</h3>
+            <p>Pela Google Play Developer API: leitura de avaliações e da configuração dos aplicativos e, quando o administrador executa uma operação de gestão, criação ou atualização de assinaturas, ficha da loja e versões de teste dos próprios aplicativos.</p>
+          </article>
+          <article class="card">
+            <div class="icon warm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg></div>
+            <h3>AdMob</h3>
+            <p>Pela AdMob API: leitura da conta de publisher, dos aplicativos e dos blocos de anúncio cadastrados, e acesso aos relatórios de desempenho da conta.</p>
+          </article>
+          <article class="card">
+            <div class="icon dark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div>
+            <h3>Verificação de acesso</h3>
+            <p>Conferência de que a autorização OAuth está válida, mostrando a conta e os escopos concedidos, sem exibir tokens.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" aria-labelledby="como-funciona">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Como funciona</span>
+          <h2 id="como-funciona">Tudo acontece no computador da Studio GGM</h2>
+          <p>Não existe servidor da Studio GGM recebendo dados do Google. As requisições saem do computador do administrador direto para as APIs do Google, por HTTPS.</p>
+        </div>
+        <ol class="steps">
+          <li><strong>Autorização</strong><span>O administrador entra com a conta Google da Studio GGM e autoriza os escopos na tela de consentimento do Google.</span></li>
+          <li><strong>Credencial local</strong><span>O Google Cloud CLI guarda a credencial no perfil do usuário, no próprio computador, fora de qualquer repositório.</span></li>
+          <li><strong>Simulação primeiro</strong><span>Toda operação que altera algo roda antes em modo de simulação, que só mostra o que seria feito.</span></li>
+          <li><strong>Revogação</strong><span>O acesso pode ser revogado a qualquer momento pela conta Google ou por um comando local.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section aria-labelledby="principios">
+      <div class="wrap">
+        <div class="grid grid-2">
+          <div>
+            <span class="eyebrow">Princípios</span>
+            <h2 id="principios">O mínimo necessário, com controle humano</h2>
+            <p class="lead">A ferramenta pede apenas os escopos de que precisa e não guarda dados do Google além do que as ferramentas oficiais do Google já guardam.</p>
+          </div>
+          <div class="card">
+            <ul class="check">
+              <li>Uso exclusivamente interno, pela conta administrativa da Studio GGM.</li>
+              <li>Alterações só com execução explícita do administrador, depois de uma simulação.</li>
+              <li>Tokens nunca são impressos na tela, gravados em arquivos próprios nem enviados a terceiros.</li>
+              <li>Segredos do cliente OAuth e credenciais ficam fora de qualquer repositório de código.</li>
+              <li>Nenhum dado do Google é vendido, compartilhado ou usado para publicidade.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand-invert" href="./" aria-label="Studio GGM, página inicial">
+          <img src="assets/marca/simbolo.svg" width="32" height="32" alt="">
+          <span class="brand-text"><span class="brand-studio">Studio</span><span class="brand-ggm">GGM</span></span>
+        </a>
+        <p>Desenvolvimento de aplicativos e soluções digitais.</p>
+        <p><a href="mailto:softggmdev@gmail.com">softggmdev@gmail.com</a></p>
+      </div>
+      <nav aria-label="Studio GGM">
+        <strong>Studio GGM</strong>
+        <ul>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="aplicativos.html">Aplicativos</a></li>
+          <li><a href="automacao.html">Automação</a></li>
+          <li><a href="suporte.html">Suporte</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Documentos">
+        <strong>Documentos</strong>
+        <ul>
+          <li><a href="privacidade.html">Política de privacidade</a></li>
+          <li><a href="termos.html">Termos de uso</a></li>
+          <li><a href="marca.html">Identidade visual</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="wrap footer-base">
+      <p>© 2026 Studio GGM. Site estático, sem cookies e sem rastreamento.</p>
+      <p>Versão 1.0.0</p>
+    </div>
+  </footer>
+</body>
+</html>

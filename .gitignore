@@ -1,0 +1,16 @@
+# Nunca versionar segredos (este repositório será público)
+client_secret*.json
+*credentials*.json
+application_default_credentials.json
+*-key.json
+*.pem
+*.p12
+*.keystore
+*.jks
+.env*
+segredos/
+# Saídas locais de teste
+# Relatórios internos, screenshots e rascunhos (não publicar)
+_privado/
+Thumbs.db
+desktop.ini
