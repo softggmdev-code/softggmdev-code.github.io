@@ -8,7 +8,7 @@
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#0D1024">
   <title>Política de Privacidade — Studio GGM</title>
-  <meta name="description" content="Política de privacidade do site da Studio GGM e da ferramenta interna Studio GGM Automação, que usa as APIs do Google Play e do AdMob com autorização OAuth.">
+  <meta name="description" content="Política de privacidade do site da Studio GGM e da ferramenta interna Studio GGM Automação, que usa APIs do Google (Play, AdMob, Site Verification e Search Console) com autorização OAuth.">
   <link rel="canonical" href="https://softggmdev-code.github.io/privacidade.html">
   <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="icon" href="assets/marca/simbolo.svg" type="image/svg+xml">
@@ -17,7 +17,7 @@
   <meta property="og:locale" content="pt_BR">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Política de Privacidade — Studio GGM">
-  <meta property="og:description" content="Política de privacidade do site da Studio GGM e da ferramenta interna Studio GGM Automação, que usa as APIs do Google Play e do AdMob com autorização OAuth.">
+  <meta property="og:description" content="Política de privacidade do site da Studio GGM e da ferramenta interna Studio GGM Automação, que usa APIs do Google (Play, AdMob, Site Verification e Search Console) com autorização OAuth.">
   <meta property="og:url" content="https://softggmdev-code.github.io/privacidade.html">
   <meta property="og:image" content="https://softggmdev-code.github.io/assets/marca/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -56,6 +56,7 @@
           <li><a href="#ferramenta">A ferramenta</a></li>
           <li><a href="#dados">Dados e permissões</a></li>
           <li><a href="#uso">Como os dados são usados</a></li>
+          <li><a href="#assistentes">Assistentes de IA</a></li>
           <li><a href="#armazenamento">Armazenamento</a></li>
           <li><a href="#compartilhamento">Compartilhamento</a></li>
           <li><a href="#retencao">Retenção e exclusão</a></li>
@@ -70,7 +71,7 @@
 
       <article class="prose">
         <h1>Política de Privacidade</h1>
-        <p class="doc-meta">Site da Studio GGM e ferramenta Studio GGM Automação · Versão 1.0 (rascunho) · Última atualização: 10 de dezembro de 2026</p>
+        <p class="doc-meta">Site da Studio GGM e ferramenta Studio GGM Automação · Versão 1.1 (rascunho) · Última atualização: 10 de dezembro de 2026</p>
         <div class="notice" role="note"><strong>Documento em revisão.</strong> Este texto foi preparado para revisão da Studio GGM e ainda não é a versão definitiva.</div>
 
         <h2 id="escopo">1. Escopo</h2>
@@ -78,7 +79,7 @@
         <p>Ela não se aplica aos aplicativos <strong>9 Meses — Minha Gravidez</strong> e <strong>Maná — Bíblia e Orações</strong>. Cada aplicativo tem sua própria política de privacidade, que descreve os dados tratados por ele e é apresentada no aplicativo e na respectiva página da loja.</p>
 
         <h2 id="responsavel">2. Responsável</h2>
-        <p>Studio GGM, contato: <a href="mailto:softggmdev@gmail.com">softggmdev@gmail.com</a>.</p>
+        <p>Controlador dos dados: Studio GGM, contato <a href="mailto:softggmdev@gmail.com">softggmdev@gmail.com</a>. A identificação completa do responsável legal (nome ou razão social e CPF ou CNPJ) será incluída na versão definitiva desta política. O mesmo e-mail é o canal para pedidos sobre dados pessoais, inclusive os previstos na LGPD.</p>
 
         <h2 id="site">3. Este site</h2>
         <p>Este site é estático e hospedado no GitHub Pages. Ele não usa cookies, formulários, scripts, ferramentas de análise, pixels de publicidade nem qualquer ferramenta de rastreamento, e não carrega fontes ou recursos de terceiros. O provedor de hospedagem pode registrar dados técnicos de acesso, como endereço IP, para segurança e operação do serviço, conforme a <a href="https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement">declaração de privacidade do GitHub</a>.</p>
@@ -98,40 +99,54 @@
             <tr><td><code>androidpublisher</code></td><td>Na Google Play Developer API, apenas para aplicativos da própria Studio GGM: ler avaliações, assinaturas, produtos e informações de publicação; e, quando o administrador executa explicitamente uma operação de gestão, criar ou atualizar assinaturas e planos, atualizar a ficha da loja e suas imagens e enviar versões para faixas de teste.</td></tr>
             <tr><td><code>admob.readonly</code></td><td>Na AdMob API, ler a conta de publisher, os aplicativos e os blocos de anúncio cadastrados pela Studio GGM.</td></tr>
             <tr><td><code>admob.report</code></td><td>Ler relatórios de desempenho de anúncios da conta AdMob da Studio GGM.</td></tr>
+            <tr><td><code>siteverification</code></td><td>Na Google Site Verification API, apenas para sites da própria Studio GGM: obter o código de verificação, confirmar a propriedade do site e consultar quais sites já estão verificados pela conta.</td></tr>
+            <tr><td><code>webmasters</code></td><td>Na Google Search Console API, apenas para sites da própria Studio GGM: cadastrar a propriedade, enviar o sitemap e consultar permissões e o status de indexação das páginas. Os relatórios do Search Console são agregados e podem incluir termos de pesquisa usados por visitantes no Google, sem identificá-los.</td></tr>
           </tbody>
         </table>
         </div>
         <p>Os dados obtidos são, em geral, dados da própria conta e dos próprios aplicativos da Studio GGM. As avaliações públicas da Google Play podem conter o nome exibido e o comentário de quem avaliou um aplicativo; esses dados são apenas exibidos ao administrador no momento da consulta.</p>
-        <p>Se a ferramenta passar a pedir um novo escopo, por exemplo para criar aplicativos ou blocos de anúncio no AdMob, esta política será atualizada antes disso.</p>
+        <p>Se a ferramenta passar a pedir um novo escopo, por exemplo <code>admob.monetization</code> para criar aplicativos ou blocos de anúncio no AdMob, esta política será atualizada antes disso.</p>
 
         <h2 id="uso">6. Como os dados são usados</h2>
         <ul>
           <li>Exibir ao administrador, no terminal do computador, o resultado das consultas.</li>
           <li>Conferir se a autorização está válida, mostrando a conta, os escopos concedidos e o tempo restante do token de acesso, sem exibir o token.</li>
           <li>Gerenciar os aplicativos da Studio GGM: acompanhar avaliações, conferir e configurar assinaturas, ficha da loja e anúncios.</li>
+          <li>Verificar a propriedade dos sites da Studio GGM e acompanhar seu cadastro e indexação na Pesquisa Google.</li>
         </ul>
-        <p>Operações que alteram algo no Google Play são executadas primeiro em modo de simulação e só são aplicadas por comando explícito do administrador. Os dados não são usados para publicidade, para criar perfis de pessoas, para treinar modelos de inteligência artificial nem para qualquer finalidade diferente das listadas acima.</p>
+        <p>Operações que alteram algo no Google Play, no AdMob ou no Search Console são executadas primeiro em modo de simulação e só são aplicadas por comando explícito do administrador. Os dados não são usados para publicidade, para criar perfis de pessoas, para treinar modelos de inteligência artificial nem para qualquer finalidade diferente das listadas acima.</p>
 
-        <h2 id="armazenamento">7. Armazenamento local</h2>
+        <h2 id="assistentes">7. Assistentes de inteligência artificial</h2>
+        <p>A Studio GGM opera a ferramenta com o auxílio de assistentes de programação de inteligência artificial, o <strong>Claude</strong> (Anthropic) e o <strong>Codex</strong> (OpenAI), que executam os scripts no computador da Studio GGM a pedido do administrador. Nesse uso:</p>
+        <ul>
+          <li>O resultado das consultas às APIs do Google exibido no terminal pode ser enviado ao provedor do assistente como parte da conversa, para que ele interprete o resultado e execute a tarefa pedida pelo administrador. Esses provedores atuam como prestadores de serviço e tratam o conteúdo conforme seus próprios termos e políticas de privacidade.</li>
+          <li>Os scripts nunca exibem nem enviam aos assistentes tokens de acesso, tokens de atualização, arquivos de cliente OAuth ou outras credenciais.</li>
+          <li>Os assistentes só executam operações que alteram algo nas contas Google com autorização explícita do administrador.</li>
+          <li>Dados obtidos das APIs do Google não são usados pela Studio GGM para desenvolver, melhorar ou treinar modelos de inteligência artificial, e as contas desses assistentes usadas pela Studio GGM são configuradas para não permitir o uso das conversas em treinamento de modelos.</li>
+        </ul>
+
+        <h2 id="armazenamento">8. Armazenamento local</h2>
         <ul>
           <li><strong>Credencial de autorização.</strong> Após o consentimento, o Google Cloud CLI grava a credencial, que inclui o token de atualização, na sua pasta de configuração, dentro do perfil do usuário no computador da Studio GGM. A Studio GGM não copia essa credencial para outro lugar.</li>
           <li><strong>Configuração do cliente OAuth.</strong> O arquivo de configuração do cliente OAuth fica em uma pasta local separada, fora de qualquer repositório de código. Os repositórios da Studio GGM bloqueiam, por configuração, o envio desses arquivos.</li>
           <li><strong>Tokens de acesso.</strong> São obtidos sob demanda, mantidos apenas na memória durante a execução e descartados ao final. Nunca são impressos na tela, gravados em arquivos próprios nem colocados em endereços (URLs).</li>
-          <li><strong>Resultados.</strong> São exibidos no terminal. Relatórios de operação podem ser salvos pelo administrador nos repositórios privados da Studio GGM, sem tokens nem segredos. Não existe servidor da Studio GGM que receba dados das APIs do Google.</li>
+          <li><strong>Resultados.</strong> São exibidos no terminal. Relatórios de operação podem ser salvos pelo administrador nos repositórios privados da Studio GGM, sem tokens nem segredos. O arquivo público de verificação do Google, na raiz do site, contém apenas o código de verificação, sem dados pessoais. Não existe servidor da Studio GGM que receba dados das APIs do Google.</li>
         </ul>
 
-        <h2 id="compartilhamento">8. Compartilhamento</h2>
-        <p>A Studio GGM não vende, aluga, transfere nem compartilha dados obtidos das APIs do Google com terceiros. As requisições são feitas diretamente do computador da Studio GGM para os servidores do Google, que é o provedor das APIs e trata esses dados conforme as suas próprias políticas.</p>
+        <h2 id="compartilhamento">9. Compartilhamento</h2>
+        <p>A Studio GGM não vende, aluga nem cede dados obtidos das APIs do Google e não os usa para publicidade. As requisições são feitas diretamente do computador da Studio GGM para os servidores do Google, que é o provedor das APIs e trata esses dados conforme as suas próprias políticas. Os únicos terceiros que podem receber esses dados são os provedores dos assistentes de IA descritos na seção 7, como prestadores de serviço e apenas para executar as tarefas pedidas pelo administrador, além dos casos exigidos por lei ou por ordem de autoridade competente.</p>
 
-        <h2 id="retencao">9. Retenção e exclusão</h2>
+        <h2 id="retencao">10. Retenção e exclusão</h2>
         <ul>
-          <li>A credencial local permanece no computador até ser revogada ou excluída (veja a seção 11).</li>
+          <li>A credencial local permanece no computador até ser revogada ou excluída (veja a seção 12).</li>
           <li>Enquanto o projeto estiver em modo de teste no Google, a autorização expira automaticamente em 7 dias e precisa ser renovada.</li>
           <li>Os resultados exibidos no terminal não são retidos pela ferramenta depois que o terminal é fechado.</li>
+          <li>Relatórios e registros de operação (logs) salvos nos repositórios privados da Studio GGM são mantidos enquanto forem úteis para administrar os aplicativos, revisados periodicamente e excluídos quando deixam de ser necessários ou a pedido.</li>
+          <li>O histórico das sessões dos assistentes de IA pode ficar guardado no computador da Studio GGM e nos serviços dos provedores, pelos prazos definidos por eles; a Studio GGM pode excluí-lo a qualquer momento.</li>
           <li>Mensagens recebidas por e-mail são mantidas pelo tempo necessário para o atendimento.</li>
         </ul>
 
-        <h2 id="seguranca">10. Segurança</h2>
+        <h2 id="seguranca">11. Segurança</h2>
         <ul>
           <li>Acesso restrito ao computador e à conta da Studio GGM.</li>
           <li>Segredos e credenciais mantidos fora do controle de versão, com bloqueio configurado nos repositórios.</li>
@@ -139,7 +154,7 @@
           <li>Menor privilégio: escopos de leitura sempre que a API oferece essa opção e simulação antes de qualquer alteração.</li>
         </ul>
 
-        <h2 id="revogacao">11. Revogação do acesso</h2>
+        <h2 id="revogacao">12. Revogação do acesso</h2>
         <p>O acesso pode ser revogado a qualquer momento, por qualquer um destes caminhos:</p>
         <ol>
           <li>Na conta Google, em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, removendo o acesso concedido à Studio GGM Automação.</li>
@@ -147,16 +162,16 @@
           <li>Excluindo o cliente OAuth no console do Google Cloud, o que invalida todas as autorizações emitidas para ele.</li>
         </ol>
 
-        <h2 id="uso-limitado">12. Uso limitado dos dados do Google</h2>
-        <p>O uso e a transferência, para qualquer outro aplicativo, de informações recebidas das APIs do Google pela Studio GGM Automação seguirão a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p>
+        <h2 id="uso-limitado">13. Uso limitado dos dados do Google</h2>
+        <p>O uso e a transferência, para qualquer outro aplicativo, de informações recebidas das APIs do Google pela Studio GGM Automação seguirão a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado. Em especial, esses dados só são usados para as funções descritas nesta política, não são transferidos a terceiros exceto como descrito na seção 9, não são usados para publicidade e não são lidos por pessoas além do próprio administrador, salvo por segurança, por exigência legal ou com consentimento.</p>
 
-        <h2 id="direitos">13. Seus direitos</h2>
+        <h2 id="direitos">14. Seus direitos</h2>
         <p>Se você acredita que algum dado pessoal seu foi tratado pela Studio GGM, por exemplo em uma avaliação pública exibida em uma consulta ou em uma mensagem enviada por e-mail, pode solicitar confirmação, acesso, correção ou exclusão pelo e-mail abaixo. No Brasil, o tratamento de dados pessoais é regido pela Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais).</p>
 
-        <h2 id="alteracoes">14. Alterações nesta política</h2>
+        <h2 id="alteracoes">15. Alterações nesta política</h2>
         <p>Esta política pode ser atualizada quando o site ou a ferramenta mudarem, por exemplo ao incluir uma nova API ou um novo escopo. A data da última atualização fica no topo desta página.</p>
 
-        <h2 id="contato">15. Contato</h2>
+        <h2 id="contato">16. Contato</h2>
         <p>Studio GGM · <a href="mailto:softggmdev@gmail.com">softggmdev@gmail.com</a></p>
       </article>
     </div>
