@@ -2,6 +2,15 @@
 
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); versões em [SemVer](https://semver.org/lang/pt-BR/).
 
+## [1.1.0] — 2026-12-10
+### Alterado
+- Política de privacidade e termos de uso 1.2, ainda em **rascunho para revisão** (aviso mantido):
+  escopos OAuth completos (inclui Play Developer Reporting e `admob.monetization`), assistentes de IA
+  (Claude e Codex) sem afirmar configuração de treinamento não confirmada, requisitos de Uso Limitado
+  do Google detalhados, verificação periódica da autorização, retenção de backups e logs locais,
+  e remoção da menção a CPF.
+- Arquivo de verificação do Google Search Console na raiz.
+
 ## [1.0.0] — 2026-12-10
 ### Adicionado
 - Identidade visual: símbolo (G em traço contínuo com pixel central), logotipo claro e escuro,
